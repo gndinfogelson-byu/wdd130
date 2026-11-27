@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulário de Pesquisa</title>
+    <link rel="stylesheet" href="estilos/formulario-pesquisa.css">
+</head>
+
+<body>
+    <header>
+        <h1>WDD 130| Formulário de Pesquisa do Usuário</h1>
+    </header>
+
+    <main>
+
+        <form>
+
+    <fieldset>
+        <legend>Informações de Contato</legend>
+
+        <label for="nome-completo">Nome completo:</label>
+        <input type="text" id="nome-completo" name="nome-completo">
+
+        <label for="email">E-mail:</label>
+        <input type="email" id="email" name="email">
+    </fieldset>
+
+    <fieldset>
+        <legend>Perguntas</legend>
+
+        <label for="quantidade">Selecione a Quantidade</label>
+        <select id="quantidade" name="quantidade">
+            <option>Um</option>
+            <option>Dois</option>
+            <option>Três</option>
+        </select>
+
+        <label for="navegador">Qual é o seu navegador favorito?</label>
+        <select id="navegador" name="navegador">
+            <option>Chrome</option>
+            <option>Firefox</option>
+            <option>Edge</option>
+        </select>
+
+        <label for="pet">Você tem um bichinho de estimação em casa?</label>
+        <input type="checkbox" id="pet" name="pet">
+
+
+
+        <label class="label-feedback" for="feedback">
+            Liste os lugares onde você morou.
+        </label>
+
+        <textarea id="feedback" name="feedback" rows="5"></textarea>
+
+        <button type="submit">Enviar</button>
+
+    </fieldset>
+
+</form>
+        
+    </main>
+
+    <footer>
+        <p>&copy; 2026 - Formulário de Pesquisa de Usuário | Gelson Dias</p>
+    </footer>
+</body>
+
+</html>

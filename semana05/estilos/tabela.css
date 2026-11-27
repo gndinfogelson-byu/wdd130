@@ -1,0 +1,58 @@
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #f8fafc;
+  color: #1e293b;
+  padding: 20px;
+}
+
+h1 {
+  font-size: 1.7rem; /* Aproximadamente 20px, proporcional à largura da tabela */
+  color: #3f0023;     /* Azul marinho clássico */
+  margin-bottom: 12px; /* Dá um respiro elegante entre o título e a tabela */
+}
+
+table {
+  border-collapse: collapse;
+  border: 2px solid #334155;
+  font-size: 0.9rem;
+  letter-spacing: 0.5px;
+  background-color: #ffffff;
+  box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1); /* Sombra suave */
+}
+
+th, td {
+  border: 1px solid #cbd5e1;
+  padding: 10px 14px;
+  text-align: left;
+}
+
+thead th, tfoot tr {
+  background-color: #0f172a;
+  color: #ffffff;
+  font-weight: 700;
+}
+
+/* Centraliza as duas últimas colunas */
+th:nth-last-child(-n + 2),
+td:nth-last-child(-n + 2) {
+  text-align: center;
+}
+
+/* Cores alternadas nas linhas do corpo (efeito zebra) */
+tbody tr:nth-child(even) {
+  background-color: #f1f5f9;
+}
+
+/* Efeito ao passar o mouse sobre as linhas de dados */
+tbody tr {
+  transition: background-color 0.2s ease;
+}
+
+tbody tr:hover {
+  background-color: #e2e8f0;
+}
+
+/* Mantém o fundo branco nas células mescladas (Sul/Oeste) para não quebrar o visual */
+tbody th[rowspan] {
+  background-color: #ffffff;
+}
