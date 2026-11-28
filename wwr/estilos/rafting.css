@@ -71,7 +71,8 @@ h2 {
     text-align: center;
 }
 
-h1 {
+/* Título da página Sobre (hero) */
+.hero h1 {
     font-family: var(--fonte-titulo);
     position: absolute;
     top: 20px;
@@ -81,7 +82,16 @@ h1 {
     opacity: 0.9;
     background-color: var(--cor-destaque1);
     color: #ffffff;
-    /* Branco no azul escuro = 10.08:1 (Aprovado) */
+}
+
+/* Títulos normais das demais páginas */
+main > h1 {
+    font-family: var(--fonte-titulo);
+    color: var(--cor-primaria);
+    text-align: center;
+    margin: 30px 0;
+    position: static;
+    margin: 10px 0 30px;
 }
 
 /* Hero */
@@ -97,6 +107,13 @@ h1 {
 
 .hero h1 {
     position: absolute;
+    top: 20px;
+    width: 100%;
+    padding: 16px;
+    text-align: center;
+    opacity: 0.9;
+    background-color: var(--cor-destaque1);
+    color: #ffffff;
 }
 
 .hero article {
@@ -200,4 +217,130 @@ footer a {
 .redes-sociais img {
     width: 32px;
     height: auto;
+}
+
+/* Página de contatos */
+
+.equipe {
+    border: 1px solid #999;
+    padding: 20px;
+    margin: 30px 0;
+    background-color: #f9f9f9;
+}
+
+.equipe h2 {
+    margin-bottom: 20px;
+}
+
+.funcionarios {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.funcionario {
+    width: 180px;
+    text-align: center;
+}
+
+.funcionario img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.contato-container {
+    display: flex;
+
+    align-items: flex-start;
+    gap: 30px;
+}
+
+.mapa,
+.formulario {
+    border: 1px solid #ccc;
+    min-height: 300px;
+    padding: 10px;
+    flex: 1;
+}
+
+.mapa iframe {
+    display: block;
+    margin: 0 auto;
+}
+
+.informacoes {
+    text-align: center;
+    margin: 20px 0;
+}
+
+.informacoes p {
+    margin: 2px 0;
+}
+
+.formulario {
+    padding: 10px;
+}
+
+.contato-form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.contato-form label {
+    font-weight: bold;
+}
+
+.contato-form input[type="text"],
+.contato-form input[type="email"],
+.contato-form textarea {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #999;
+    border-radius: 4px;
+    font-family: inherit;
+}
+
+.titulo-radio {
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+.radio-opcao {
+    font-weight: normal;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 5px;
+}
+
+.newsletter {
+    margin-top: 10px 0;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: normal;
+}
+
+.contato-form button {
+    margin-top: 10px;
+    padding: 10px;
+    background-color: var(--cor-primaria);
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.contato-form button:hover {
+    background-color: var(--cor-destaque1);
+}
+
+.formulario h3 {
+    color: var(--cor-primaria);
+    margin-bottom: 5px;
 }
