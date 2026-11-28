@@ -257,6 +257,7 @@ footer a {
 .mapa iframe {
     display: block;
     margin: 0 auto;
+    border: 0;
 }
 
 .informacoes {
@@ -331,10 +332,4 @@ footer a {
 .formulario h3 {
     color: var(--cor-primaria);
     margin-bottom: 5px;
-}
-
-.mapa iframe {
-    display: block;
-    margin: 0 auto;
-    border: 0;
 }
