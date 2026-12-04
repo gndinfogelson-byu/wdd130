@@ -539,3 +539,51 @@ body {
     background-color: var(--cor-primaria);
     color: white;
 }
+
+/* Responsividade para celulares */
+
+@media (max-width: 768px) {
+
+    header {
+        width: 100%;
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    header nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    footer {
+        width: 100%;
+        flex-direction: column;
+        gap: 10px;
+        text-align: center;
+    }
+
+    .grid-home {
+        grid-template-columns: 1fr;
+    }
+
+    .passeio {
+        grid-template-columns: 1fr;
+    }
+
+    .contato-container {
+        flex-direction: column;
+    }
+
+    .galeria-aventuras {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero-texto {
+        width: 90%;
+        padding: 10px;
+    }
+
+    .hero-texto h1 {
+        font-size: 1.5rem;
+    }
+}
