@@ -19,9 +19,13 @@ body {
 }
 
 header,
-main,
 footer {
     width: 840px;
+    margin: 0 auto;
+}
+
+main {
+    max-width: 1200px;
     margin: 0 auto;
 }
 
@@ -309,7 +313,7 @@ footer a {
 .newsletter {
     display: flex;
     align-items: center;
-    gap: 8px;
+    gap: 10px;
     margin: 10px 0;
     font-weight: normal;
 }
@@ -332,4 +336,206 @@ footer a {
 .formulario h3 {
     color: var(--cor-primaria);
     margin-bottom: 5px;
+}
+
+/* Hero da página inicial */
+
+.hero-home {
+    position: relative;
+    width: 100%;
+}
+
+.hero-home img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.hero-texto {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    text-align: center;
+    color: white;
+
+    background-color: rgba(0, 0, 0, 0.5);
+
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.hero-texto h1 {
+    margin-bottom: 10px;
+    color: white;
+}
+
+.hero-texto p {
+    margin: 0;
+}
+
+/* -----------*/
+
+/* página inicial */
+
+/* Newsletter */
+
+.newsletter {
+    max-width: 840px;
+    margin: 20px auto;
+}
+
+.newsletter h2 {
+    margin-bottom: 15px;
+}
+
+.newsletter form {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+.newsletter input[type="text"],
+.newsletter input[type="email"] {
+    padding: 8px;
+    min-width: 220px;
+}
+
+.newsletter button {
+    padding: 8px 16px;
+    background-color: var(--cor-primaria);
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+
+.newsletter button:hover {
+    background-color: var(--cor-destaque1);
+}
+
+
+/* Chamada de ação */
+
+.cta {
+    max-width: 840px;
+    margin: 20px auto;
+    text-align: center;
+}
+
+.cta h2 {
+    margin-bottom: 10px;
+}
+
+.cta p {
+    margin-bottom: 15px;
+}
+
+.botao {
+    display: inline-block;
+    background-color: var(--cor-primaria);
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+.botao:hover {
+    background-color: var(--cor-destaque1);
+}
+
+
+/* Grid da página inicial */
+
+.grid-home {
+    max-width: 840px;
+    margin: 20px auto;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+
+    border: 5px solid red;
+}
+
+.grid-home article {
+    background-color: #f8f8f8;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.grid-home img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 5px;
+    margin-bottom: 10px;
+}
+
+.grid-home h2 {
+    margin-bottom: 10px;
+}
+
+.grid-home p {
+    text-align: center;
+    line-height: 1.5;
+}
+
+body {
+    background-color: pink !important;
+}
+
+/* passeios */
+
+.passeio {
+    display: grid;
+    grid-template-columns: 350px 1fr;
+    gap: 30px;
+    align-items: start;
+
+    max-width: 840px;
+    margin: 30px auto;
+}
+
+.passeio img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.passeio h2 {
+    text-align: left;
+    margin-bottom: 10px;
+}
+
+.passeio p {
+    line-height: 1.6;
+}
+
+/* Tabela */
+
+.tabela-passeios {
+    max-width: 840px;
+    margin: 30px auto;
+}
+
+.tabela-passeios table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.tabela-passeios th,
+.tabela-passeios td {
+    border: 1px solid #999;
+    padding: 10px;
+    text-align: center;
+}
+
+.tabela-passeios th {
+    background-color: var(--cor-primaria);
+    color: white;
 }

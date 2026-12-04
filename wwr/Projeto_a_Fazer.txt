@@ -1,0 +1,51 @@
+Para revisão:
+
+ Todas as imagens possuem atributo alt.
+ Há apenas um <h1> por página.
+ O HTML valida sem erros graves.
+ O CSS não possui links quebrados.
+ O site continua organizado em tela de computador e celular.
+ O menu permanece igual em todas as páginas.
+ ter criado múltiplas páginas, navegação entre elas e formulários mostra que você está aplicando bem o conteúdo do curso.
+
+🟩 = caixa verde sem preencher - a Fazer
+✅ Já concluído
+
+Site
+
+✅ Navegação funcionando entre as páginas.
+✅ Rodapé consistente em todas as páginas.
+✅ Links das redes sociais funcionando.
+✅ Página contato.html.
+✅ Página sobre.html.
+✅ Página passeio.html.
+✅ Estrutura base da index.html.
+✅ index.html
+✅ Hero com imagem grande.
+✅ Mensagem sobre a imagem usando position: absolute.
+✅ Formulário de newsletter com nome e e-mail.
+✅ Botão para passeio.html.
+✅ Duas imagens adicionais com conteúdo relacionado.
+✅ Layout usando CSS Grid.
+✅ passeio.html
+✅ Chamada para ação para contato.html.
+✅ Três passeios com imagem e descrição.
+✅ Tabela de passeios.
+✅ Layout usando Grid.
+
+🔍 Checklist de revisão final
+Imagens
+✅ Todas as imagens possuem atributo alt.
+Estrutura
+✅ Apenas um <h1> por página.
+✅ Cabeçalho e menu consistentes em todas as páginas.
+✅ Rodapé consistente em todas as páginas.
+Responsividade
+✅ Hero da página inicial adapta-se ao redimensionamento.
+✅ Formulário da newsletter ajusta-se à largura da tela.
+✅ Grid da página inicial funciona corretamente.
+✅ Página de passeios mantém o alinhamento imagem + texto.
+CSS
+✅ Um único arquivo rafting.css utilizado em todas as páginas.
+✅ Sem links quebrados para o CSS.
+✅ Grid e Flexbox utilizados ao longo do projeto.
